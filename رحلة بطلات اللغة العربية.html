@@ -1,0 +1,476 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>رحلة بطلات اللغة العربية</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;800&family=Tajawal:wght@500;700&display=swap">
+<style>
+/* layout: one centred column "castle hall", one screen at a time */
+:root{color-scheme:light;
+--ink:#3d2466;--paper:#fffafd;--pink:#ff8fbf;--pink-s:#ffe0ee;--purple:#7e57c2;--purple-s:#eadfff;
+--blue:#8fcdf5;--blue-s:#e0f3ff;--yellow:#ffd966;--yellow-s:#fff3c4;--teal:#3fc8bd;--teal-s:#d5f6f1;--good:#16806a;--bad:#b83263;
+--display:"Baloo Bhaijaan 2","Tajawal",Tahoma,sans-serif;--body:"Tajawal",Tahoma,Arial,sans-serif}
+body{background:linear-gradient(180deg,#cfeaff 0,#eadfff 45%,#ffe0ee 100%) fixed #eadfff;color:var(--ink);font:700 18px/1.7 var(--body);min-height:100vh;
+padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box}
+#app{max-width:820px;margin:0 auto;padding-block:10px 40px;direction:rtl;text-align:center}
+h1,h2,h3{font-family:var(--display);line-height:1.45;margin:.2em 0;text-wrap:balance}
+h1{font-size:clamp(30px,8vw,52px);color:var(--purple);text-shadow:0 3px 0 #fff}
+h2{font-size:clamp(23px,5.5vw,32px)}
+p{margin:.35em 0}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;border:0;border-radius:20px;padding:12px 20px;background:#fff;box-shadow:0 5px 0 #c9b4ee;min-height:52px;touch-action:manipulation}
+button:active{transform:translateY(3px);box-shadow:0 2px 0 #c9b4ee}
+button:focus-visible,input:focus-visible{outline:4px solid var(--purple);outline-offset:2px}
+button:disabled{cursor:default}
+.big{font-family:var(--display);font-size:clamp(23px,6vw,32px);background:var(--yellow);box-shadow:0 7px 0 #d9a520;padding:12px 38px;border-radius:40px}
+.main{background:var(--purple);color:#fff;box-shadow:0 5px 0 #4f2f8f;font-size:20px}
+.pulse{animation:pulse 1.4s ease-in-out infinite}
+@keyframes pulse{50%{scale:1.07}}
+.bar{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;align-items:center;margin-bottom:12px}
+.bar>div{display:flex;gap:8px;flex-wrap:wrap}
+.bar button{padding:6px 12px;min-height:44px;font-size:15px;border-radius:14px}
+.pill{background:#fff;border-radius:30px;padding:6px 14px;font-variant-numeric:tabular-nums}
+.card{background:var(--paper);border-radius:30px;padding:20px 16px;box-shadow:0 10px 30px #7e57c230;border:4px solid #fff}
+.screen{animation:in .45s ease}
+@keyframes in{from{translate:0 18px;scale:.98}}
+.row{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-top:16px}
+.girls{display:flex;justify-content:center;align-items:flex-end;gap:4px}
+.girls svg{width:min(26vw,120px);height:auto;animation:bob 3s ease-in-out infinite}
+.girls svg:nth-child(2){animation-delay:.6s}.girls svg:nth-child(3){animation-delay:1.2s}
+@keyframes bob{50%{translate:0 -7px}}
+.castle{width:100%;max-width:520px;height:auto;display:block;margin:0 auto -8px}
+.school{font-size:20px;line-height:1.9}
+input{border:3px solid var(--purple-s);border-radius:18px;padding:10px 14px;width:min(100%,340px);text-align:center;background:#fff}
+.rooms{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;margin-top:14px}
+.room{border-radius:120px 120px 24px 24px;padding:26px 14px 16px;display:flex;flex-direction:column;align-items:center;gap:2px;background:var(--c);border:5px solid #fff}
+.room b{font-family:var(--display);font-size:21px}
+.room .ic{font-size:46px;line-height:1.2}
+.room:disabled{filter:grayscale(.75);opacity:.65}
+.hall{grid-column:1/-1;border-radius:24px;--c:var(--yellow-s)}
+.keys{font-size:28px;letter-spacing:8px}
+.keys span{opacity:.2;filter:grayscale(1)}.keys span.on{opacity:1;filter:none}
+.lesson{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0;text-align:center}
+.lesson>div{background:var(--c);border-radius:22px;padding:12px}
+.lesson .ex{font-family:var(--display);font-size:24px;line-height:2}
+.progress{height:14px;background:#fff;border-radius:10px;overflow:hidden;margin-bottom:12px}
+.progress i{display:block;height:100%;background:linear-gradient(90deg,var(--teal),var(--pink));transition:width .4s}
+.pic{font-size:clamp(54px,15vw,84px);line-height:1.35}
+.q{font-family:var(--display);font-size:clamp(21px,5.4vw,30px);line-height:1.9;margin:.2em 0 .6em}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.opts button{font-size:23px;background:var(--blue-s)}
+button.ok{background:#bdf0d9!important;outline:4px solid var(--good)}
+button.no{background:#ffd0df!important;outline:4px solid var(--bad);animation:shake .35s}
+@keyframes shake{25%{translate:7px 0}75%{translate:-7px 0}}
+.fb{margin-top:16px;min-height:30px;font-size:21px}
+.fb .g{color:var(--good)}.fb .b{color:var(--bad)}
+.fb strong{font-family:var(--display);font-size:27px;display:block}
+.pool{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;min-height:70px;margin-bottom:14px}
+.chip{background:var(--yellow-s);font-size:21px;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab;padding:8px 16px}
+.chip.sel{outline:4px solid var(--purple);background:var(--yellow)}
+.chip.drag{position:relative;z-index:20;cursor:grabbing;transition:none;transform:none}
+.bins{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:8px}
+.bin{border:4px dashed var(--purple);border-radius:22px;background:var(--c);padding:8px 4px;min-height:170px;display:flex;flex-direction:column;gap:6px;align-items:center;box-shadow:none}
+.bin b{font-family:var(--display);font-size:clamp(16px,4.2vw,22px)}
+.bin em{font-style:normal;background:#fff;border-radius:12px;padding:0 10px}
+.bin.over{background:#fff}
+.timeline{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.timeline i{flex:1;height:8px;border-radius:6px;background:linear-gradient(270deg,var(--pink),var(--teal))}
+.match{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.match>div{display:flex;flex-direction:column;gap:12px;min-width:0}
+.match button{flex:1;font-size:20px;background:var(--purple-s);padding:8px}
+.match .r button{background:var(--teal-s)}
+.match button.sel{outline:4px solid var(--purple);background:var(--yellow)}
+.timer{font-size:20px;background:var(--pink-s);border-radius:20px;display:inline-block;padding:4px 18px;margin-bottom:8px}
+.stars-big{font-size:46px;color:#e8a800}
+.score{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}
+.score div{background:var(--c);border-radius:20px;padding:10px 4px}
+.score b{display:block;font:800 32px var(--display)}
+.skills{list-style:none;padding:0;margin:8px 0;display:grid;gap:8px}
+.skills li{background:var(--c);border-radius:16px;padding:8px 14px}
+#cert{width:100%;height:auto;border-radius:14px;box-shadow:0 8px 24px #3d246640;display:block;margin:14px 0}
+.modal{position:fixed;inset:0;background:#3d246699;display:flex;align-items:center;justify-content:center;padding:16px;z-index:30;direction:rtl}
+.modal .card{max-width:480px;width:100%;max-height:90%;overflow:auto;text-align:center}
+.fx{position:fixed;top:-40px;pointer-events:none;z-index:40;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh) rotate(500deg)}}
+.pop{position:fixed;left:50%;top:42%;font-size:110px;pointer-events:none;z-index:40;animation:pop .9s ease-out forwards}
+@keyframes pop{0%{transform:translate(-50%,-50%) scale(.2)}50%{transform:translate(-50%,-50%) scale(1.25) rotate(18deg)}100%{transform:translate(-50%,-190%) scale(.5);opacity:0}}
+#dl button{color:var(--ink)}
+@media (max-width:560px){.bar{gap:6px}.bar>div{gap:5px;justify-content:center;width:100%}.bar button{font-size:13px;padding:4px 8px;min-height:40px}.pill{font-size:13px;padding:4px 9px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fx,.pop{display:none}}
+</style>
+<div id="app" lang="ar" dir="rtl"></div>
+<script>
+"use strict";
+document.documentElement.lang="ar";document.documentElement.dir="rtl";
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const app=$("#app"), AR=n=>Number(n).toLocaleString("ar-EG",{useGrouping:false});
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+/* ---------- content ---------- */
+// mcq: [picture, question, correct, wrong options[], explanation]
+const M=(p,q,a,w,e)=>({p,q,a,w,e});
+const TF=(q,t,e)=>({p:"🤔",q:"صوابٌ أم خطأ؟<br>"+q,a:t?"صواب ✔":"خطأ ✘",w:[t?"خطأ ✘":"صواب ✔"],e});
+const SH="لام شمسية",QM="لام قمرية";
+const lam=(p,word,sun,v)=>M(p,`ما نوع اللام في كلمة «${word}»؟`,sun?SH:QM,[sun?QM:SH],`${v}: ${sun?"لا ننطق اللام، والحرف بعدها مشدَّد.":"ننطق اللام ساكنةً."}`);
+const NV=(p,word,noun)=>M(p,`«${word}» اسمٌ أم فعلٌ؟`,noun?"اسم":"فعل",[noun?"فعل":"اسم"],noun?`«${word}» اسمٌ لأنها تدلّ على شيء أو مكان.`:`«${word}» فعلٌ لأنها تدلّ على عملٍ في زمن.`);
+const TN=(p,word,past)=>M(p,`«${word}» فعلٌ ماضٍ أم مضارع؟`,past?"ماضٍ":"مضارع",[past?"مضارع":"ماضٍ"],past?"حدثَ وانتهى، فهو ماضٍ.":"يحدثُ الآن، فهو مضارع.");
+const PR=(p,s,a,w,e)=>M(p,"أكملي بالضمير المناسب:<br>"+s,a,w,e||`نقول: ${a} ${s.replace("(.....) ","")}`);
+
+const ROOMS=[
+{name:"غرفة اللّام السحرية",topic:"اللام الشمسية واللام القمرية",ic:"🌞🌙",c:"var(--yellow-s)",
+lesson:`<div class="lesson"><div style="--c:var(--yellow-s)"><h3>☀️ اللام الشمسية</h3><p>نكتبها ولا ننطقها، ويكون الحرف بعدها مشدَّدًا.</p><p class="ex">الشَّمْس &nbsp; النَّجْم</p><p>حروفها: ت ث د ذ ر ز س ش ص ض ط ظ ل ن</p></div>
+<div style="--c:var(--blue-s)"><h3>🌙 اللام القمرية</h3><p>نكتبها وننطقها ساكنةً.</p><p class="ex">الْقَمَر &nbsp; الْكِتَاب</p><p>حروفها: أ ب ج ح خ ع غ ف ق ك م هـ و ي</p></div></div>`,
+stages:[
+{type:"sort",title:"اسحبي كل كلمة إلى مكانها",bins:["☀️ لام شمسية","🌙 لام قمرية"],items:[["☀️ الشمس",0],["🌙 القمر",1],["⭐ النجم",0],["📘 الكتاب",1],["✈️ الطائرة",0],["🐟 السمكة",0],["🚪 الباب",1],["🌸 الزهرة",0]]},
+{type:"mcq",title:"اختاري الإجابة الصحيحة",qs:[
+M("✏️","أيُّ كلمةٍ فيها لامٌ قمرية؟","القلم",["التفاح","الدجاجة"],"الْقَلَم: ننطق اللام."),
+M("🍎","أيُّ كلمةٍ فيها لامٌ شمسية؟","الرمان",["الجمل","الموز"],"الرُّمّان: لا ننطق اللام."),
+lam("🌹","الوردة",false,"الْوَرْدَة"),lam("🍏","التفاحة",true,"التُّفّاحَة"),
+M("🌞","أيُّ هذه الحروف حرفٌ شمسي؟","ن",["ب","ق"],"النون حرف شمسي، مثل: النَّخْلَة.")]},
+{type:"mcq",title:"صواب أم خطأ",qs:[
+TF("ننطق اللام في كلمة «الشمس».",false,"نقول: الشَّمْس، ولا ننطق اللام."),
+TF("ننطق اللام في كلمة «القمر».",true,"نقول: الْقَمَر."),
+TF("الحرف الذي بعد اللام الشمسية يكون مشدَّدًا.",true,"مثل: النَّجْم."),
+TF("كلمة «البيت» فيها لامٌ شمسية.",false,"الْبَيْت: لامها قمرية.")]},
+{type:"match",title:"صِلي الكلمة بصورتها",pairs:[["الأسد","🦁"],["الفيل","🐘"],["الشجرة","🌳"],["الديك","🐓"]]},
+{type:"mcq",title:"تحدّي الوقت ⏱️",time:60,qs:[lam("🍇","العنب",false,"الْعِنَب"),lam("🐝","النحلة",true,"النَّحْلَة"),lam("🐎","الحصان",false,"الْحِصان"),lam("🚀","الصاروخ",true,"الصّاروخ")]}]},
+
+{name:"غرفة الأسماء والأفعال",topic:"الاسم والفعل",ic:"📚🏃‍♀️",c:"var(--teal-s)",
+lesson:`<div class="lesson"><div style="--c:var(--teal-s)"><h3>🏷️ الاسم</h3><p>كلمةٌ تدلّ على إنسانٍ أو حيوانٍ أو نباتٍ أو جمادٍ أو مكان.</p><p class="ex">بِنْت، عُصْفور، زَهْرَة، كِتاب، مَدْرَسَة</p></div>
+<div style="--c:var(--pink-s)"><h3>🏃‍♀️ الفعل</h3><p>كلمةٌ تدلّ على عملٍ يحدثُ في زمن.</p><p class="ex">شَرِبَ، يَكْتُبُ، تَلْعَبُ، تَرْسُمُ</p></div></div>`,
+stages:[
+{type:"sort",title:"ضعي كل كلمة في سلّتها",bins:["🏷️ الاسم","🏃‍♀️ الفعل"],items:[["مدرسة",0],["تلعب",1],["كتاب",0],["يكتب",1],["زهرة",0],["شرب",1],["عصفور",0],["ترسم",1]]},
+{type:"mcq",title:"انظري إلى الصورة ثم أجيبي",qs:[
+M("👧📖","أيُّ كلمةٍ فعلٌ يناسب الصورة؟","تقرأ",["كتاب","قصة"],"«تقرأ» عملٌ تقوم به البنت."),
+M("🐈💤","أيُّ كلمةٍ اسمٌ؟","قطة",["تنام","نامَ"],"«قطة» اسم حيوان."),
+M("🐟🌊","«تسبحُ السمكةُ في الماءِ.»<br>أين الفعل؟","تسبحُ",["السمكةُ","الماءِ"],"«تسبحُ» تدلّ على عمل."),
+M("👩‍🌾🌱","«يزرعُ الفلاحُ الأرضَ.»<br>أين الفعل؟","يزرعُ",["الفلاحُ","الأرضَ"],"«يزرعُ» تدلّ على عمل."),
+M("👧🍎","«أكلتْ ليلى التفاحةَ.»<br>أيُّ كلمةٍ اسمٌ؟","ليلى",["أكلتْ","تأكلُ"],"«ليلى» اسم إنسان.")]},
+{type:"mcq",title:"صواب أم خطأ",qs:[TF("كلمة «قلم» اسم.",true,"القلم جماد."),TF("كلمة «يجري» اسم.",false,"«يجري» فعل."),TF("كلمة «معلمة» فعل.",false,"«معلمة» اسم إنسان."),TF("كلمة «نامَ» فعل.",true,"تدلّ على عملٍ في الزمن الماضي.")]},
+{type:"match",title:"صِلي الكلمة بصورتها",pairs:[["عصفور","🐦"],["بيت","🏠"],["يسبح","🏊"],["يركض","🏃"]]},
+{type:"mcq",title:"تحدّي الوقت ⏱️",time:60,qs:[NV("🌷","حديقة",true),NV("🐇","قفزَ",false),NV("🧼","تغسلُ",false),NV("🔑","مفتاح",true)]}]},
+
+{name:"غرفة الزمن العجيب",topic:"الفعل الماضي والفعل المضارع",ic:"⏳✨",c:"var(--blue-s)",
+lesson:`<div class="timeline"><span>⏮️ أمسِ</span><i></i><span>الآنَ ▶️</span></div><div class="lesson"><div style="--c:var(--purple-s)"><h3>الفعل الماضي</h3><p>عملٌ حدثَ وانتهى.</p><p class="ex">أمسِ كَتَبَتْ هدى الدرسَ.</p><p>كَتَبَ، لَعِبَ، رَسَمَ، شَرِبَ</p></div>
+<div style="--c:var(--teal-s)"><h3>الفعل المضارع</h3><p>عملٌ يحدثُ الآن.</p><p class="ex">الآنَ تَكْتُبُ هدى الدرسَ.</p><p>يَكْتُبُ، يَلْعَبُ، يَرْسُمُ، يَشْرَبُ</p></div></div>
+<p>💡 المضارع يبدأ بأحد حروف كلمة «أنيت»: أ، ن، ي، ت.<br>انتبهي: «أَكَلَ» و«نامَ» فعلان ماضيان، لأن الحرف الأول من أصل الفعل.</p>`,
+stages:[
+{type:"sort",timeline:true,title:"رتّبي الأفعال على خط الزمن",bins:["⏮️ ماضٍ","▶️ مضارع"],items:[["كتب",0],["يكتب",1],["لعب",0],["يلعب",1],["رسم",0],["يرسم",1],["شرب",0],["يشرب",1]]},
+{type:"mcq",title:"أكملي الجملة",qs:[
+M("👧📖","أمسِ ..... سلمى قصةً.","قرأتْ",["تقرأُ"],"«أمسِ» تدلّ على الماضي."),
+M("👩‍🍳","..... أمي الطعامَ الآنَ.","تطبخُ",["طبختْ"],"«الآنَ» تدلّ على المضارع."),
+M("👦⚽","..... أحمدُ بالكرةِ البارحةَ.","لعبَ",["يلعبُ"],"«البارحةَ» تدلّ على الماضي."),
+M("🐦🌳","العصفورُ ..... الآنَ على الشجرةِ.","يغرّدُ",["غرّدَ"],"«الآنَ» تدلّ على المضارع."),
+M("👵🏡","في الأسبوعِ الماضي ..... جدّتي.","زرْتُ",["أزورُ"],"«الأسبوع الماضي» وقتٌ انتهى."),
+M("🪑","ما المضارعُ من الفعل «جلسَ»؟","يجلسُ",["جالس","جلوس"],"جلسَ ← يجلسُ."),
+M("🚪","ما الماضي من الفعل «يفتحُ»؟","فتحَ",["مفتاح","افتحْ"],"يفتحُ ← فتحَ.")]},
+{type:"mcq",title:"صواب أم خطأ",qs:[TF("«أكلَ» فعلٌ ماضٍ.",true,"أكلَ ← يأكلُ."),TF("«ينامُ» فعلٌ ماضٍ.",false,"«ينامُ» مضارع، وماضيه «نامَ»."),TF("كلمة «أمسِ» تدلّ على الزمن الماضي.",true,"أمسِ يومٌ مضى."),TF("«تكتبُ» فعلٌ مضارع.",true,"يحدث الآن، ويبدأ بالتاء.")]},
+{type:"match",title:"صِلي الماضي بمضارعه",pairs:[["رسمَ 🎨","يرسمُ"],["شربَ 🥛","يشربُ"],["سبحَ 🏊","يسبحُ"],["قرأَ 📖","يقرأُ"]]},
+{type:"mcq",title:"تحدّي الوقت ⏱️",time:60,qs:[TN("🚶‍♀️","ذهبَ",true),TN("🏊‍♀️","تسبحُ",false),TN("🍽️","نأكلُ",false),TN("🔓","فتحَ",true)]}]},
+
+{name:"غرفة الضمائر",topic:"الضمائر",ic:"🗣️👭",c:"var(--pink-s)",
+lesson:`<div class="lesson"><div style="--c:var(--pink-s)"><h3>🙋‍♀️ المتكلّم</h3><p>من يتحدّث عن نفسه</p><p class="ex">أنا، نحن</p></div>
+<div style="--c:var(--teal-s)"><h3>👉 المخاطَب</h3><p>من نتحدّث إليه</p><p class="ex">أنتَ، أنتِ، أنتما، أنتم، أنتنَّ</p></div>
+<div style="--c:var(--purple-s)"><h3>💭 الغائب</h3><p>من نتحدّث عنه</p><p class="ex">هو، هي، هما، هم، هنَّ</p></div></div>`,
+stages:[
+{type:"sort",title:"ضعي كل ضمير في مجموعته",bins:["🙋‍♀️ متكلّم","👉 مخاطَب","💭 غائب"],items:[["أنا",0],["نحن",0],["أنتَ",1],["أنتِ",1],["أنتما",1],["أنتم",1],["أنتنَّ",1],["هو",2],["هي",2],["هما",2],["هم",2],["هنَّ",2]]},
+{type:"mcq",title:"من يتكلّم؟",qs:[
+M("🙋‍♀️","تتحدّث ريمُ عن نفسها.<br>أيَّ ضميرٍ تستعمل؟","أنا",["هي","أنتِ"],"المتكلّمة تقول: أنا."),
+M("👧👉👧","تخاطبُ ريمُ صديقتَها سارة.<br>ماذا تقول لها؟","أنتِ",["أنتَ","هي"],"للمخاطَبة نقول: أنتِ."),
+M("👧💭👦","تتحدّث ريمُ عن ولدٍ غائب.<br>أيَّ ضميرٍ تستعمل؟","هو",["أنتَ","هي"],"للغائب المذكّر: هو."),
+M("👩‍🏫👧👧👧","تخاطبُ المعلمةُ طالباتِ الصف.<br>ماذا تقول لهنّ؟","أنتنَّ",["أنتم","هنَّ"],"لجماعة الإناث المخاطبات: أنتنَّ."),
+M("👭","تتحدّث بنتان عن نفسيهما.<br>أيَّ ضميرٍ تستعملان؟","نحن",["هما","أنتما"],"المتكلّمتان تقولان: نحن.")]},
+{type:"mcq",title:"أكملي الجملة",qs:[
+PR("👧📖","(.....) أقرأُ القصةَ.","أنا",["هي","نحن"]),
+PR("👧⚽","(.....) تلعبُ بالكرةِ.","هي",["أنا","هم"]),
+PR("✍️","(.....) تكتبونَ الدرسَ.","أنتم",["هم","نحن"]),
+PR("🏫","(.....) ذهبوا إلى المدرسةِ.","هم",["أنتم","هنَّ"]),
+PR("🧹","(.....) ترتّبينَ غرفتَكِ.","أنتِ",["أنتَ","هي"]),
+PR("🎨","(.....) ترسمانِ لوحتَكما.","أنتما",["أنتم","نحن"]),
+PR("👧👧👧","(.....) يساعدْنَ أمَّهنَّ.","هنَّ",["هم","أنتنَّ"])]},
+{type:"match",title:"صِلي الضمير بالجملة المناسبة",pairs:[["أنا","أرسمُ زهرةً."],["نحن","نلعبُ معًا."],["هو","يقودُ دراجتَه."],["هنَّ","يقرأْنَ القصةَ."]]},
+{type:"mcq",title:"تحدّي الوقت ⏱️",time:60,qs:[TF("«نحن» من ضمائر المتكلّم.",true,"أنا ونحن للمتكلّم."),TF("«هي» من ضمائر المخاطَب.",false,"«هي» من ضمائر الغائب."),TF("نقول للولد: «أنتِ».",false,"للولد: أنتَ، وللبنت: أنتِ."),TF("«هما» ضميرٌ للاثنين الغائبين.",true,"مثل: هما يلعبانِ.")]}]}
+];
+
+const FINAL=[
+[lam("🌴","النخلة",true,"النَّخْلَة"),lam("🎒","الحقيبة",false,"الْحَقيبَة"),lam("🕌","المسجد",false,"الْمَسْجِد"),lam("🍽️","الصحن",true,"الصَّحْن"),lam("🐪","الجمل",false,"الْجَمَل"),lam("🦊","الثعلب",true,"الثَّعْلَب")],
+[NV("🪟","نافذة",true),NV("😴","ينامُ",false),NV("🦋","فراشة",true),NV("✂️","قصَّ",false),M("🧒🥛","«يشربُ سامي الحليبَ.»<br>أين الفعل؟","يشربُ",["سامي","الحليبَ"],"«يشربُ» تدلّ على عمل."),M("🌳🍊","«قطفتْ هبةُ البرتقالَ.»<br>أين الفعل؟","قطفتْ",["هبةُ","البرتقالَ"],"«قطفتْ» تدلّ على عمل.")],
+[TN("🧺","غسلَ",true),TN("🎤","تنشدُ",false),M("🌧️","أمسِ ..... المطرُ.","نزلَ",["ينزلُ"],"«أمسِ» للماضي."),M("🪥","..... مريمُ أسنانَها الآنَ.","تنظّفُ",["نظّفتْ"],"«الآنَ» للمضارع."),TN("😄","ضحكَ",true),TN("🌱","نزرعُ",false)],
+[PR("🏠","(.....) نحبُّ وطنَنا.","نحن",["أنا","هم"]),PR("📘","(.....) يقرأُ كتابَه.","هو",["هي","أنا"]),PR("⚽⚽","(.....) يلعبانِ في الساحةِ.","هما",["هم","هو"]),PR("📚","(.....) تقرأْنَ دروسَكنَّ.","أنتنَّ",["هنَّ","أنتم"]),PR("🧒","(.....) تحملُ حقيبتَكَ يا خالد.","أنتَ",["أنتِ","هو"]),PR("🖍️","(.....) أُلوّنُ الرسمةَ.","أنا",["نحن","هي"])]
+];
+const PRAISE=["أحسنتِ!","رائعة يا بطلة!","إجابة صحيحة!","أنتِ مبدعة!","واصلي التألّق!"];
+const pick=a=>a[Math.random()*a.length|0];
+
+/* ---------- state ---------- */
+const KEY="arabic-castle-v1";
+const fresh=()=>({name:"",rooms:[null,null,null,null],final:null,sfx:true,music:true});
+let S=fresh();
+try{const d=JSON.parse(localStorage.getItem(KEY));if(d&&Array.isArray(d.rooms))S=Object.assign(fresh(),d)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+let live=0; // stars earned in the round being played
+const totalStars=()=>S.rooms.reduce((n,r)=>n+(r?r.best:0),0)+(S.final?S.final.best:0);
+const passed=i=>!!(S.rooms[i]&&S.rooms[i].passed);
+const allPassed=()=>[0,1,2,3].every(passed);
+
+/* ---------- sound ---------- */
+let ac=null,musicTimer=null,step=0;
+function audio(){try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume()}catch(e){}return ac}
+function tone(f,at,dur,vol,type){if(!ac)return;const o=ac.createOscillator(),g=ac.createGain(),t=ac.currentTime+at;o.type=type||"sine";o.frequency.value=f;g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol,t+.02);g.gain.exponentialRampToValueAtTime(.001,t+dur);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+dur+.05)}
+function sound(k){if(!S.sfx||!audio())return;
+ if(k==="good")[659,880,1319].forEach((f,i)=>tone(f,i*.09,.25,.16,"triangle"));
+ else if(k==="bad")[300,233].forEach((f,i)=>tone(f,i*.14,.25,.12));
+ else [523,659,784,1047,784,1047].forEach((f,i)=>tone(f,i*.13,.35,.17,"triangle"))}
+const TUNE=[523,0,659,0,784,659,587,0,440,0,523,0,587,523,494,0];
+function music(){clearInterval(musicTimer);musicTimer=null;if(!S.music||!audio())return;
+ musicTimer=setInterval(()=>{if(document.hidden)return;const f=TUNE[step++%TUNE.length];if(f)tone(f,0,.7,.035);if(step%4===1)tone(f?f/4:131,0,1.1,.03)},360)}
+document.addEventListener("pointerdown",()=>{audio();if(S.music&&!musicTimer)music()});
+
+/* ---------- effects ---------- */
+function burst(n){for(let i=0;i<n;i++){const e=document.createElement("span");e.className="fx";e.textContent=pick(["⭐","✨","🌟","🎀","💖","🌸"]);e.style.left=Math.random()*94+"%";e.style.fontSize=16+Math.random()*22+"px";e.style.animationDuration=1.6+Math.random()*1.8+"s";document.body.append(e);setTimeout(()=>e.remove(),3600)}}
+function pop(){const e=document.createElement("span");e.className="pop";e.textContent="⭐";document.body.append(e);setTimeout(()=>e.remove(),900)}
+
+/* ---------- drawings ---------- */
+function girl(dress,hair,veil){
+ const head=veil?`<path d="M60 14C28 14 24 50 30 80L22 100H98L90 80C96 50 92 14 60 14Z" fill="${veil}"/>`
+ :`<path d="M60 16C30 16 28 46 31 66h58c3-20 1-50-29-50Z" fill="${hair}"/><circle cx="27" cy="66" r="10" fill="${hair}"/><circle cx="93" cy="66" r="10" fill="${hair}"/><circle cx="29" cy="55" r="5" fill="#ff5fa2"/><circle cx="91" cy="55" r="5" fill="#ff5fa2"/>`;
+ return `<svg viewBox="0 0 120 180" aria-hidden="true"><path d="M48 150v22M72 150v22" stroke="#5a4a78" stroke-width="10" stroke-linecap="round"/>${head}
+<path d="M42 88Q60 80 78 88L96 156Q60 166 24 156Z" fill="${dress}"/><path d="M43 92L22 124M77 92L98 124" stroke="${dress}" stroke-width="13" stroke-linecap="round"/>
+<circle cx="21" cy="128" r="6" fill="#f7c9a3"/><circle cx="99" cy="128" r="6" fill="#f7c9a3"/>
+<path d="M48 87L60 101L72 87Z" fill="#fff"/><circle cx="60" cy="52" r="27" fill="#f7c9a3"/>
+${veil?`<path d="M33 48Q60 12 87 48Q60 30 33 48Z" fill="${veil}"/>`:`<path d="M33 48Q38 22 62 25Q84 27 87 48Q70 42 62 32Q52 46 33 48Z" fill="${hair}"/>`}
+<circle cx="50" cy="55" r="3.5" fill="#3d2466"/><circle cx="70" cy="55" r="3.5" fill="#3d2466"/><circle cx="43" cy="63" r="4.5" fill="#ff9db8"/><circle cx="77" cy="63" r="4.5" fill="#ff9db8"/>
+<path d="M52 65Q60 73 68 65" stroke="#a3405f" stroke-width="3" fill="none" stroke-linecap="round"/></svg>`}
+const GIRLS=()=>`<div class="girls">${girl("#4f8fc9","#5b3a29")}${girl("#7e57c2","","#f48fb9")}${girl("#2fa79d","#2b1d18")}</div>`;
+const CASTLE=`<svg class="castle" viewBox="0 0 520 190" role="img" aria-label="قلعة اللغة العربية">
+<g fill="#fff" opacity=".85"><ellipse cx="60" cy="45" rx="45" ry="17"/><ellipse cx="455" cy="62" rx="50" ry="18"/></g>
+<g fill="#ffc2dd"><rect x="120" y="70" width="50" height="120"/><rect x="350" y="70" width="50" height="120"/><rect x="170" y="105" width="180" height="85"/></g>
+<rect x="228" y="55" width="64" height="135" fill="#ffd6e9"/>
+<g fill="#7e57c2"><path d="M112 72L145 22L178 72Z"/><path d="M342 72L375 22L408 72Z"/><path d="M218 58L260 8L302 58Z"/></g>
+<path d="M170 105h20v-14h22v14h16v0M292 105h18v-14h22v14h18" fill="#ffc2dd"/>
+<path d="M235 190v-35a25 25 0 0 1 50 0v35Z" fill="#8a5a9e"/>
+<g fill="#ffd966"><circle cx="145" cy="105" r="11"/><circle cx="375" cy="105" r="11"/><circle cx="260" cy="90" r="14"/><circle cx="195" cy="140" r="9"/><circle cx="325" cy="140" r="9"/></g>
+<path d="M260 8V0l24 6-24 6" fill="#3fc8bd" stroke="#3fc8bd"/></svg>`;
+
+/* ---------- shell ---------- */
+let timerId=null, run=0;
+function view(html,noBar){
+ clearInterval(timerId);run++;
+ const bar=`<nav class="bar"><div><button data-a="home">🏠 الرئيسية</button><button data-a="map">🏰 القلعة</button><button data-a="board">🏆 إنجازاتي</button><button data-a="restart">🔄 من جديد</button></div>
+ <div><button data-a="music" aria-pressed="${S.music}">${S.music?"🎵 الموسيقى":"🔇 الموسيقى"}</button><button data-a="sfx" aria-pressed="${S.sfx}">${S.sfx?"🔊 المؤثرات":"🔇 المؤثرات"}</button><span class="pill">⭐ <b id="st">${AR(totalStars()+live)}</b></span><span class="pill">النقاط: <b id="pt">${AR((totalStars()+live)*10)}</b></span></div></nav>`;
+ app.innerHTML=bar+`<main class="screen">${html}</main>`;
+ window.scrollTo(0,0);
+}
+const hud=()=>{$("#st").textContent=AR(totalStars()+live);$("#pt").textContent=AR((totalStars()+live)*10)};
+let current=()=>home();
+function go(fn){current=fn;fn()}
+function modal(html){const m=document.createElement("div");m.className="modal";m.innerHTML=`<div class="card" role="dialog" aria-modal="true">${html}</div>`;app.append(m);return m}
+
+app.addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const a=b.dataset.a;
+ if(a==="home"){live=0;go(home)}
+ else if(a==="map"){live=0;go(map)}
+ else if(a==="music"){S.music=!S.music;save();music();b.textContent=S.music?"🎵 الموسيقى":"🔇 الموسيقى";b.setAttribute("aria-pressed",S.music)}
+ else if(a==="sfx"){S.sfx=!S.sfx;save();b.textContent=S.sfx?"🔊 المؤثرات":"🔇 المؤثرات";b.setAttribute("aria-pressed",S.sfx)}
+ else if(a==="board")board();
+ else if(a==="close")b.closest(".modal").remove();
+ else if(a==="restart")modal(`<h2>نبدأ من جديد؟</h2><p>ستُمحى النجوم والمفاتيح والاسم.</p><div class="row"><button class="main" data-a="reset">نعم، من جديد</button><button data-a="close">لا، أكمل اللعب</button></div>`);
+ else if(a==="reset"){const {sfx,music:mu}=S;S=Object.assign(fresh(),{sfx,music:mu});save();live=0;go(home)}
+});
+
+function board(){
+ modal(`<h2>🏆 لوحة الإنجازات</h2><p>⭐ النجوم: ${AR(totalStars())} &nbsp;•&nbsp; النقاط: ${AR(totalStars()*10)}</p>
+ <ul class="skills">${ROOMS.map((r,i)=>`<li style="--c:${r.c}">${passed(i)?"🗝️":"🔒"} ${r.topic}: ${S.rooms[i]?`${AR(S.rooms[i].best)} من ${AR(roomMax(i))}`:"لم تبدأ بعد"}</li>`).join("")}
+ <li style="--c:var(--yellow-s)">${allPassed()?"🏅 لقب «بطلة اللغة العربية»":"🔒 لقب «بطلة اللغة العربية»: اجمعي المفاتيح الأربعة"}</li>
+ <li style="--c:var(--pink-s)">${S.final?"👑 لقب «أميرة اللغة العربية»":"🔒 لقب «أميرة اللغة العربية»: أكملي القاعة الملكية"}</li></ul>
+ <button class="main" data-a="close">إغلاق</button>`);
+}
+const roomMax=i=>ROOMS[i].stages.reduce((n,s)=>n+(s.qs||s.items||s.pairs).length,0);
+
+function home(){
+ const started=S.rooms.some(Boolean);
+ view(`<div class="card">${CASTLE}<h1>رحلة بطلات اللغة العربية</h1>
+ <p class="school">مدرسة بنات الظاهرية الأساسية<br>الصف الثالث الأساسي<br>بإشراف المعلمة: وجدان أبو علان</p>
+ ${GIRLS()}
+ <p><label for="nm">ما اسمكِ يا بطلة؟</label></p><input id="nm" maxlength="30" autocomplete="off" placeholder="اكتبي اسمكِ هنا" value="${esc(S.name)}">
+ <p id="warn" role="alert" style="color:var(--bad)"></p>
+ <button class="big pulse" id="go">ابدئي المغامرة!</button>
+ ${started?`<p>تقدّمكِ محفوظ. إن كنتِ طالبةً جديدة فاضغطي «من جديد».</p>`:""}</div>`);
+ const start=()=>{const n=$("#nm").value.trim();if(!n){$("#warn").textContent="اكتبي اسمكِ أولًا لنضعه على الشهادة.";$("#nm").focus();return}S.name=n;save();sound("win");go(map)};
+ $("#go").onclick=start;$("#nm").onkeydown=e=>{if(e.key==="Enter")start()};
+}
+
+function map(){
+ const open=i=>i===0||passed(i-1);
+ view(`<div class="card"><h2>🏰 قلعة اللغة العربية</h2><p>أهلًا ${esc(S.name||"يا بطلة")}! أكملي كل غرفة لتحصلي على مفتاحها وتفتحي التالية.</p>
+ <div class="keys" aria-label="المفاتيح السحرية">${[0,1,2,3].map(i=>`<span class="${passed(i)?"on":""}">🗝️</span>`).join("")}</div>
+ <div class="rooms">${ROOMS.map((r,i)=>`<button class="room" style="--c:${r.c}" data-room="${i}" ${open(i)?"":"disabled"}><span class="ic">${r.ic}</span><b>${r.name}</b><span>${r.topic}</span><span>${passed(i)?`🗝️ أُنجزت • ⭐ ${AR(S.rooms[i].best)}/${AR(roomMax(i))} • العبي ثانيةً`:open(i)?"✨ ادخلي":"🔒 مقفلة"}</span></button>`).join("")}
+ <button class="room hall" id="hall" ${allPassed()?"":"disabled"}><span class="ic">👑</span><b>القاعة الملكية</b><span>${allPassed()?"الاختبار النهائي والشهادة":"🔒 تُفتح بالمفاتيح الأربعة"}</span></button></div>
+ ${S.final?`<div class="row"><button id="res">📜 شهادتي ونتيجتي</button></div>`:""}</div>`);
+ $$("[data-room]").forEach(b=>b.onclick=()=>go(()=>intro(+b.dataset.room)));
+ $("#hall").onclick=()=>go(finalIntro);
+ if(S.final)$("#res").onclick=()=>go(results);
+}
+
+function intro(i){
+ live=0;const r=ROOMS[i];
+ view(`<div class="card"><div class="pic">${r.ic}</div><h2>${r.name}</h2><p>تعلّمي أولًا:</p>${r.lesson}
+ <p>في الغرفة ${AR(r.stages.length)} تحدّيات. كل إجابة صحيحة من المحاولة الأولى = ⭐</p><button class="big" id="go">هيّا نلعب!</button></div>`);
+ $("#go").onclick=()=>playRoom(i,0,0);
+}
+
+function playRoom(i,s,score){
+ const r=ROOMS[i];
+ if(s>=r.stages.length)return endRoom(i,score);
+ const st=r.stages[s];
+ const head=`<h2>${st.title}</h2><p>${r.name} • التحدّي ${AR(s+1)} من ${AR(r.stages.length)}</p>`;
+ const next=got=>playRoom(i,s+1,score+got);
+ if(st.type==="sort")sortStage(st,head,next);
+ else if(st.type==="match")matchStage(st,head,next);
+ else quiz(shuffle(st.qs),head,st.time,next);
+}
+
+/* multiple choice, true/false and timed */
+function quiz(qs,head,time,done,onAnswer){
+ let n=0,got=0,left=time,answered=false;
+ const show=()=>{
+  const q=qs[n];answered=false;
+  view(`${head}<div class="progress"><i style="width:${n/qs.length*100}%"></i></div><div class="card">
+  ${time?`<div class="timer">⏱️ الوقت المتبقّي: <span id="tm">${AR(left)}</span></div>`:""}
+  <p>السؤال ${AR(n+1)} من ${AR(qs.length)}</p><div class="pic" aria-hidden="true">${q.p}</div><div class="q">${q.q}</div>
+  <div class="opts">${shuffle([q.a,...q.w]).map(o=>`<button data-o="${o}">${o}</button>`).join("")}</div><div class="fb" aria-live="polite"></div></div>`);
+  $$("[data-o]").forEach(b=>b.onclick=()=>answer(b.dataset.o,b));
+  if(time)timerId=setInterval(()=>{left--;$("#tm").textContent=AR(Math.max(left,0));if(left<=0)answer(null)},1000);
+ };
+ const answer=(val,btn)=>{
+  if(answered)return;answered=true;clearInterval(timerId);
+  const q=qs[n],ok=val===q.a,out=time&&left<=0;
+  $$("[data-o]").forEach(b=>{b.disabled=true;if(b.dataset.o===q.a)b.classList.add("ok")});
+  if(ok){got++;live++;hud();sound("good");pop();burst(12)}else{if(btn)btn.classList.add("no");sound("bad")}
+  if(onAnswer)onAnswer(q,ok);
+  const last=n===qs.length-1||out;
+  $(".fb").innerHTML=`<strong class="${ok?"g":"b"}">${ok?pick(PRAISE)+" ⭐":out?"انتهى الوقت! يمكنكِ المحاولة مرةً أخرى.":"حاولي في السؤال التالي، أنتِ تستطيعين!"}</strong>
+  <p>${ok?"":`الإجابة الصحيحة: ${q.a}<br>`}${q.e}</p><button class="main" id="nx">${last?"متابعة":"السؤال التالي"} ⬅</button>`;
+  $("#nx").onclick=()=>{if(last)done(got);else{n++;show()}};
+  $("#nx").scrollIntoView({block:"nearest",behavior:"smooth"});
+ };
+ show();
+}
+
+/* drag and drop (or tap a word, then tap a box) */
+function sortStage(st,head,done){
+ let got=0,left=st.items.length,sel=null;const missed=new Set();
+ const cols=["var(--yellow-s)","var(--blue-s)","var(--purple-s)"];
+ view(`${head}<div class="card">${st.timeline?`<div class="timeline"><span>⏮️ أمسِ</span><i></i><span>الآنَ ▶️</span></div>`:""}
+ <p>اسحبي الكلمة إلى الصندوق، أو اضغطي الكلمة ثم الصندوق.</p>
+ <div class="pool">${shuffle(st.items.map((x,k)=>k)).map(k=>`<button class="chip" data-k="${k}">${st.items[k][0]}</button>`).join("")}</div>
+ <div class="bins" style="--n:${st.bins.length}">${st.bins.map((b,k)=>`<div class="bin" role="button" tabindex="0" data-b="${k}" style="--c:${cols[k]}"><b>${b}</b></div>`).join("")}</div><div class="fb" aria-live="polite"></div></div>`);
+ const fb=$(".fb");
+ const place=(chip,bin)=>{
+  const k=+chip.dataset.k,b=+bin.dataset.b;
+  if(st.items[k][1]===b){
+   const first=!missed.has(k);if(first){got++;live++;hud();pop()}
+   bin.insertAdjacentHTML("beforeend",`<em>${st.items[k][0]}</em>`);chip.remove();sel=null;left--;sound("good");burst(8);
+   fb.innerHTML=`<strong class="g">${first?pick(PRAISE)+" ⭐":"صحيح الآن!"}</strong>`;
+   if(!left){fb.innerHTML+=`<button class="main" id="nx">متابعة ⬅</button>`;$("#nx").onclick=()=>done(got);$("#nx").scrollIntoView({block:"nearest"})}
+  }else{missed.add(k);sound("bad");chip.classList.remove("no");void chip.offsetWidth;chip.classList.add("no");fb.innerHTML=`<strong class="b">ليس هذا مكانها، فكّري وحاولي مرةً أخرى.</strong>`}
+ };
+ const choose=c=>{$$(".chip").forEach(x=>x.classList.remove("sel","no"));sel=c;c.classList.add("sel")};
+ $$(".chip").forEach(c=>{
+  let x0,y0,moved=false,down=false;
+  const under=e=>{c.style.pointerEvents="none";const el=document.elementFromPoint(e.clientX,e.clientY);c.style.pointerEvents="";return el&&el.closest(".bin")};
+  const reset=()=>{down=false;c.classList.remove("drag");c.style.translate="";$$(".bin").forEach(b=>b.classList.remove("over"))};
+  c.onpointerdown=e=>{down=true;moved=false;x0=e.clientX;y0=e.clientY;try{c.setPointerCapture(e.pointerId)}catch(_){}};
+  c.onpointermove=e=>{if(!down)return;const dx=e.clientX-x0,dy=e.clientY-y0;if(Math.hypot(dx,dy)>8)moved=true;if(moved){c.classList.add("drag");c.style.translate=`${dx}px ${dy}px`;const t=under(e);$$(".bin").forEach(b=>b.classList.toggle("over",b===t))}};
+  c.onpointerup=e=>{if(!down)return;const t=moved?under(e):null;reset();if(t)place(c,t)};
+  c.onpointercancel=reset;
+  c.onclick=()=>{if(!moved)choose(c);moved=false};
+ });
+ $$(".bin").forEach(b=>{b.onclick=()=>{if(sel)place(sel,b)};b.onkeydown=e=>{if((e.key==="Enter"||e.key===" ")&&sel){e.preventDefault();place(sel,b)}}});
+}
+
+function matchStage(st,head,done){
+ let got=0,left=st.pairs.length,sel=null;const missed=new Set();const ids=st.pairs.map((x,k)=>k);
+ view(`${head}<div class="card"><p>اضغطي من العمود الأيمن ثم ما يناسبه من العمود الأيسر.</p><div class="match">
+ <div>${shuffle(ids).map(k=>`<button data-l="${k}">${st.pairs[k][0]}</button>`).join("")}</div>
+ <div class="r">${shuffle(ids).map(k=>`<button data-r="${k}">${st.pairs[k][1]}</button>`).join("")}</div></div><div class="fb" aria-live="polite"></div></div>`);
+ const fb=$(".fb");
+ $$("[data-l]").forEach(b=>b.onclick=()=>{$$("[data-l]").forEach(x=>x.classList.remove("sel","no"));sel=b;b.classList.add("sel")});
+ $$("[data-r]").forEach(b=>b.onclick=()=>{
+  $$("[data-r]").forEach(x=>x.classList.remove("no"));
+  if(!sel){fb.innerHTML=`<strong>ابدئي من العمود الأيمن.</strong>`;return}
+  const k=+sel.dataset.l;
+  if(+b.dataset.r===k){
+   const first=!missed.has(k);if(first){got++;live++;hud();pop()}
+   [sel,b].forEach(x=>{x.classList.remove("sel","no");x.classList.add("ok");x.disabled=true});sel=null;left--;sound("good");burst(8);
+   fb.innerHTML=`<strong class="g">${first?pick(PRAISE)+" ⭐":"صحيح الآن!"}</strong>`;
+   if(!left){fb.innerHTML+=`<button class="main" id="nx">متابعة ⬅</button>`;$("#nx").onclick=()=>done(got);$("#nx").scrollIntoView({block:"nearest"})}
+  }else{missed.add(k);b.classList.add("no");sound("bad");fb.innerHTML=`<strong class="b">حاولي مرةً أخرى.</strong>`}
+ });
+}
+
+function endRoom(i,score){
+ const max=roomMax(i),ok=score>=Math.ceil(max*.6),old=S.rooms[i];
+ S.rooms[i]={best:Math.max(score,old?old.best:0),passed:ok||!!(old&&old.passed)};save();live=0;
+ current=()=>map();
+ view(`<div class="card"><div class="pic">${ok?"🗝️✨":"🌱"}</div><h2>${ok?"حصلتِ على المفتاح السحري!":"اقتربتِ من المفتاح!"}</h2>
+ <p class="stars-big">⭐ ${AR(score)} من ${AR(max)}</p><p>${ok?(allPassed()?"جمعتِ المفاتيح الأربعة! أنتِ الآن «بطلة اللغة العربية» 🏅 والقاعة الملكية مفتوحة.":"رائعة يا بطلة! فُتح لكِ باب جديد."):`تحتاجين إلى ${AR(Math.ceil(max*.6))} نجمة على الأقل. راجعي الشرح وحاولي مرةً أخرى.`}</p>
+ ${GIRLS()}<div class="row"><button class="main" data-a="map">${ok?"العودة إلى القلعة":"القلعة"}</button><button id="again">🔁 أعيدي الغرفة</button></div></div>`);
+ $("#again").onclick=()=>go(()=>intro(i));
+ if(ok){sound("win");burst(60)}
+}
+
+function finalIntro(){
+ live=0;
+ view(`<div class="card"><div class="pic">👑🏰</div><h2>القاعة الملكية</h2><p>اختبارٌ شامل من ${AR(16)} سؤالًا عن موضوعات الغرف الأربع.<br>أجيبي بهدوء، ثم استلمي شهادتكِ.</p>${GIRLS()}<button class="big" id="go">ابدئي الاختبار</button></div>`);
+ $("#go").onclick=()=>{
+  const qs=shuffle(FINAL.flatMap((pool,t)=>shuffle(pool).slice(0,4).map(q=>Object.assign({t},q))));
+  const per=[0,0,0,0];
+  quiz(qs,`<h2>👑 الاختبار النهائي</h2>`,0,got=>{
+   S.final={got,total:qs.length,per,best:Math.max(got,S.final?S.final.best:0)};save();live=0;sound("win");go(results);burst(90);
+  },(q,ok)=>{if(ok)per[q.t]++});
+ };
+}
+
+function results(){
+ const f=S.final,good=f.per.map((n,t)=>[n,t]).filter(x=>x[0]>=3),weak=f.per.map((n,t)=>[n,t]).filter(x=>x[0]<3);
+ const list=(a,c,ic)=>`<ul class="skills">${a.map(([n,t])=>`<li style="--c:${c}">${ic} ${ROOMS[t].topic} (${AR(n)} من ${AR(4)})</li>`).join("")}</ul>`;
+ view(`<div class="card"><div class="pic">👑</div><h1>أميرة اللغة العربية</h1><p>${esc(S.name)}، وصلتِ إلى نهاية الرحلة. ${f.got>=13?"أداءٌ مذهل!":"أحسنتِ، وبالتدريب تزدادين تألّقًا!"}</p>
+ <div class="score"><div style="--c:var(--teal-s)">صحيحة ✔<b>${AR(f.got)}</b></div><div style="--c:var(--pink-s)">خاطئة ✘<b>${AR(f.total-f.got)}</b></div><div style="--c:var(--yellow-s)">النتيجة<b>${AR(Math.round(f.got/f.total*100))}٪</b></div></div>
+ ${good.length?`<h3>🌟 مهارات أتقنتِها</h3>${list(good,"var(--teal-s)","✅")}`:""}
+ ${weak.length?`<h3>🌱 مهارات تحتاج إلى تدريب</h3>${list(weak,"var(--yellow-s)","📝")}`:""}
+ <h3>📜 شهادتكِ</h3><img id="cert" alt="شهادة بطلة اللغة العربية باسم ${esc(S.name)}">
+ <p id="hint">لحفظ الشهادة: اضغطي عليها مطوّلًا في الهاتف، أو بالزر الأيمن في الحاسوب، ثم اختاري حفظ الصورة.</p>
+ <div class="row"><a id="dl" hidden download="certificate.png"><button tabindex="-1">⬇️ نزّلي الشهادة</button></a><button class="main" data-a="map">🏰 العودة إلى القلعة</button><button id="again">🔁 أعيدي الاختبار</button></div></div>`);
+ $("#again").onclick=()=>go(finalIntro);
+ certificate(good.map(x=>ROOMS[x[1]].topic),weak.map(x=>ROOMS[x[1]].topic),run);
+}
+
+async function certificate(good,weak,mine){
+ try{await Promise.race([Promise.all([document.fonts.load('800 60px "Baloo Bhaijaan 2"',"شهادة"),document.fonts.load('700 30px "Tajawal"',"شهادة")]),new Promise(r=>setTimeout(r,2500))])}catch(e){}
+ if(mine!==run)return;
+ const W=1400,H=1000,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+ const D='"Baloo Bhaijaan 2", Tahoma, sans-serif',B='"Tajawal", Tahoma, sans-serif';
+ const bg=x.createLinearGradient(0,0,W,H);bg.addColorStop(0,"#fff6fb");bg.addColorStop(1,"#eef7ff");x.fillStyle=bg;x.fillRect(0,0,W,H);
+ [["#7e57c2",18,26],["#ffd966",10,48],["#ff8fbf",4,66]].forEach(([col,w,m])=>{x.strokeStyle=col;x.lineWidth=w;x.strokeRect(m,m,W-2*m,H-2*m)});
+ x.textAlign="center";x.direction="rtl";
+ const t=(s,y,size,col,font,max)=>{x.fillStyle=col;x.font=`${font===D?800:700} ${size}px ${font}`;x.fillText(s,W/2,y,max||1200)};
+ t("👑",160,90,"#000",B);
+ t("شهادة بطلة اللغة العربية",265,76,"#7e57c2",D);
+ t("مدرسة بنات الظاهرية الأساسية • الصف الثالث الأساسي",335,32,"#3d2466",B);
+ t("تُمنح هذه الشهادة للطالبة",415,34,"#3d2466",B);
+ t(S.name,510,72,"#b83263",D,1100);
+ x.strokeStyle="#ffd966";x.lineWidth=5;x.beginPath();x.moveTo(350,540);x.lineTo(1050,540);x.stroke();
+ t("لإتمامها رحلة قلعة اللغة العربية، وحصولها على لقب «أميرة اللغة العربية»",605,34,"#3d2466",B);
+ t(`نتيجة الاختبار النهائي: ${AR(S.final.got)} من ${AR(S.final.total)}   •   مجموع النجوم: ${AR(totalStars())}`,665,30,"#3d2466",B);
+ let y=730;
+ if(good.length){t("مهارات أتقنتها: "+good.join("، "),y,27,"#16806a",B);y+=50}
+ if(weak.length)t("مهارات تحتاج إلى تدريب: "+weak.join("، "),y,27,"#8a5a00",B);
+ t("بإشراف المعلمة: وجدان أبو علان",880,34,"#3d2466",D);
+ t(new Date().toLocaleDateString("ar-EG",{year:"numeric",month:"long",day:"numeric"}),925,26,"#3d2466",B);
+ x.font="60px sans-serif";[["⭐",150,170],["🌸",1250,170],["🎀",150,890],["⭐",1250,890]].forEach(([e,a,b])=>x.fillText(e,a,b));
+ const url=c.toDataURL("image/png"),img=$("#cert");if(!img)return;img.src=url;
+ if(location.protocol==="file:"){const a=$("#dl");a.href=url;a.hidden=false;$("button",a).onclick=e=>{e.preventDefault();const l=document.createElement("a");l.href=url;l.download="certificate.png";l.click()}}
+}
+go(home);
+</script>
+
+</body></html>
